@@ -1,1 +1,3 @@
-remote_theme: typewriter
+remote_theme: alixedi/typewriter
+plugins:
+  - jekyll-remote-theme
